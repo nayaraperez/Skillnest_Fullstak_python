@@ -70,7 +70,7 @@ letras = [
     't', 'i', 'r', 'i', 'm', 'i', 'c', 'u', 'a', 'r', 'o'
 ]
 
-mi = letras[15] + letras[14]
+mi = letras[15].upper() + letras[14]
 gato = letras[5] + letras[6] + letras[11] + letras[21]
 comia = letras [9] + letras [21] + letras [15] + letras [16] + letras [1]
 pan = letras[0] + letras[1] + letras [4]
